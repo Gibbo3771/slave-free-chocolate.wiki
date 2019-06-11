@@ -1,4 +1,4 @@
-## Contributing
+
 
 If you want to contribute then fork the repo and branch from the **develop branch**. If you are picking up an issue from  the issue tracker, please format your branch names as the following:
 
