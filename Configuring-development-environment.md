@@ -3,7 +3,7 @@ __Rails__
 
 I recommend using rbenv to manage Ruby versions. The application uses ruby 2.6.1. One you have cloned the repo to your machine, go to the root directory and run in your terminal:
 
-    rbenv install 2.6.1p33 && rbenv local 2.6.1p33
+    rbenv install 2.6.1 && rbenv local 2.6.1
     gem install bundler
     bundle install
 
